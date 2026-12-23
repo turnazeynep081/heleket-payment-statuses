@@ -1,5 +1,7 @@
 # heleket-payment-statuses — status matrix for the Heleket invoice contract
 
+> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Third-party legacy build, not Heleket's official API.
+
 The legacy gateway this matrix was checked against is still online at [heleket-invoice-archive.net/?mode=admin](https://heleket-invoice-archive.net/?mode=admin). The matrix below collects every `payment_status` value the public Heleket pages define, marks which of them are final on this contract, and ties each row to the recorded webhook deliveries in [heleket-fixtures](https://github.com/turnazeynep081/heleket-fixtures) and [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive).
 
 ## Which statuses exist and which of them are final
