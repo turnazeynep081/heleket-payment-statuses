@@ -78,3 +78,9 @@ open record with a passed `expired_at` stays `wait` with
 [heleket-fixtures](https://github.com/turnazeynep081/heleket-fixtures)
 runs all four rules against the recorded delivery set and ends with
 `Result: PASS`.
+
+## Live Telegram bot
+
+The same gateway also has a Telegram bot: **@getkickdrop_bot** — one free USDT spin a day
+for Kick viewers ($20–$500, USDT TRC-20 / ERC-20, no KYC). It is live, not an archive: the
+bot issues the same invoice links this repo describes.
